@@ -87,8 +87,8 @@ All names, numbers and addresses in these pictures are made up.
 | Plan | Price | What's included |
 | --- | --- | --- |
 | **Free** | **$0** | 3 apps with 10 users each, core licensing, community support |
-| **Starter** | **$1** a month | 20 apps, unlimited users, Runtime Vault file hosting |
-| **Pro** | **$2** a month | 40 apps, unlimited users, all features included |
+| **Starter** | **$1** a month | 10 apps with 50 users each, variables, block list and private downloads |
+| **Pro** | **$2** a month | 50 apps, unlimited users, all features, Discord alerts and dedicated support |
 
 ## SDKs
 
