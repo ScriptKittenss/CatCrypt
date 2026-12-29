@@ -88,7 +88,7 @@ All names, numbers and addresses in these pictures are made up.
 | --- | --- | --- |
 | **Free** | **$0** | 3 apps with 10 users each, core licensing, community support |
 | **Starter** | **$1** a month | 10 apps with 50 users each, variables, block list and private downloads |
-| **Pro** | **$2** a month | 50 apps, unlimited users, all features, Discord alerts and dedicated support |
+| **Pro** | **$2** a month | 50 apps, unlimited users, all features, Discord alerts and support |
 
 ## SDKs
 
